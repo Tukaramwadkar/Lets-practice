@@ -1,0 +1,1039 @@
+1. Check whether a number is positive, negative, or zero
+Logic:
+1. Take a number from the user.
+2. If number > 0, print Positive.
+3. If number < 0, print Negative.
+4. Otherwise, print Zero.
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        if (num > 0) {
+            System.out.println("Positive Number");
+        } else if (num < 0) {
+            System.out.println("Negative Number");
+        } else {
+            System.out.println("Zero");
+        }
+    }
+}
+
+
+==========================================================================================
+
+
+2. Check whether a number is even or odd
+Logic:
+- If num % 2 == 0, it is even.
+- Otherwise, it is odd.
+
+import java.util.*;
+public class FindNum
+{
+    public static void main(String [] x)
+    {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter Number");
+        int num=sc.nextInt();
+        
+        if(num>0)
+        {
+            System.out.println("Number is positive");
+        }
+        else if(num < 0)
+        {
+            System.out.println("Number is negative");
+        }
+        else{
+            System.out.println("Number is Zero");
+        }
+    }
+}
+
+============================================================================================
+3. Find the greatest of two numbers
+Logic:
+- Compare two numbers using >.
+- Print the greater number.
+- If both are equal, print Equal.
+
+import java.util.*;
+public class FindGreatestNum
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter first Num");
+            int a=sc.nextInt();
+
+            System.out.println("Enter second Num");
+            int b=sc.nextInt();
+
+            if(a>b)
+            {
+                System.out.println("a is greatest number");
+            }
+            else if(b>a)
+            {
+                System.out.println("b is greatest number");
+            }
+	    else
+	    {
+		System.out.println("both are equal");
+	    }
+            
+        }
+    }
+
+============================================================================================
+
+4. Check voting eligibility
+Logic:
+- Take age as input.
+- If age >= 18, eligible.
+- Otherwise, not eligible.
+
+
+
+import java.util.*;
+public class FindAge
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter your age");
+            int age=sc.nextInt();
+
+            if(age>=18)
+            {
+                System.out.println("you are eligible to vote");
+            }
+            else
+            {
+                System.out.println("you are not eleigible to vote");
+            }
+        }
+    }
+
+
+============================================================================================
+5. Check whether a year is a leap year
+Logic:
+A year is a leap year if:
+- Divisible by 400, OR
+- Divisible by 4 but not divisible by 100.
+
+
+import java.util.*;
+public class LeapYear
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter year to check ");
+            int year=sc.nextInt();
+
+            if(year%400==0  ||  (year%4==0  && year%100 !=0  ))
+            {
+                System.out.println("year is leap year");
+            }
+            else
+            {
+                System.out.println("not leap year");
+            }
+            
+        }
+    }
+
+============================================================================================
+6. Find the greatest among three numbers
+Logic: Compare all three numbers.
+
+import java.util.*;
+public class LeapYear
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter first num ");
+            int a=sc.nextInt();
+
+            System.out.println("Enter second num ");
+            int b=sc.nextInt();
+
+            System.out.println("Enter third num ");
+            int c=sc.nextInt();
+
+            if(a>b && a>c)
+            {
+                System.out.println("a is greatest number");
+            }
+            else if(b>a  && b>c)
+            {
+                System.out.println("b is greatest");
+            }
+            else
+            {
+                System.out.println("c is greatest");
+            }
+        }
+    }
+
+============================================================================================
+
+
+
+/*7. Calculate student grade
+Logic:
+Marks	Grade
+90–100	A
+75–89	B
+60–74	C
+35–59	D
+Below 35	Fail
+*/
+
+import java.util.*;
+public class LeapYear
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter your marks");
+            int marks=sc.nextInt();
+
+            if( marks>=90  && marks<=100)
+            {
+                System.out.println("grade A");
+            }
+            else if(marks>=75  && marks<=89)
+            {
+                System.out.println("grade B");
+            }
+            else if(marks>=60  && marks<=74)
+            {
+                System.out.println("grade C");
+            }
+            else if(marks>=35  && marks<=59)
+            {
+                System.out.println("grade d");
+            }
+            else
+            {
+                System.out.println("fail");
+            }
+        }
+    }
+
+============================================================================================
+
+/*
+8. Check whether a character is vowel or consonant
+Logic:
+- Take a character.
+- Check whether it is a, e, i, o, or u.
+- Otherwise, check that it is an alphabet.
+*/
+
+import java.util.*;
+public class CheckVowelsConsonants
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter character");
+            char ch=sc.next().charAt(0);
+        if(ch>='A' && ch<='Z'   ||  ch>='a' && ch<='z')
+        {
+            if((ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u') ||
+                (ch=='A' || ch=='E' || ch=='I' || ch=='O' || ch=='U'))
+                    {
+                        System.out.println("character is vowels");
+                    }
+            else
+            {
+                System.out.println("character is consonanats");
+            }
+        }
+            
+        }
+    }
+
+============================================================================================
+9. Check whether a number is divisible by 5 and 11
+Logic: Use the AND (&&) operator.
+
+
+
+
+import java.util.*;
+public class Prctice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            int num=55;
+            if( num%5==0  && num%11==0)
+            {
+                System.out.println("num is divisible by  5 & 11");
+                
+            }
+            else
+            {
+                System.out.println("num is not divisible by  5 & 11");
+            }
+            
+        }
+    }
+
+
+============================================================================================
+
+/*
+
+10. Calculate electricity bill
+Logic (sample rates):
+- First 100 units: ₹5 per unit.
+- Next 100 units: ₹7 per unit.
+- Above 200 units: ₹10 per unit.
+
+*/
+
+import java.util.*;
+public class Prctice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter units");
+            int units=sc.nextInt();
+            double bill;
+            
+            if(units<=100)
+            {
+                bill=units*5;
+                System.out.println("your bill is" +bill);
+            }
+            else if(units<=200)
+            {
+                bill=units*5+(units-100)*7;
+                System.out.println("your bill is" +bill);
+            }
+            else
+            {
+                 bill=units*5+units*7+(units-200)*10;
+                 System.out.println("your bill is" +bill);
+            }
+        }
+    }
+
+============================================================================================
+
+
+
+
+
+/*
+
+11. Display day name using number
+Logic: Enter 1 to 7 and display the corresponding day.
+*/
+
+import java.util.*;
+public class Prctice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter day num");
+            int day=sc.nextInt();
+
+            switch(day)
+                {
+                case 1:
+                        System.out.println("Monday");
+                        break;
+                case 2:
+                        System.out.println("Tuesday");
+                        break;
+                case 3:
+                        System.out.println("Wednsday");
+                        break;
+                case 4:
+                        System.out.println("thruday");
+                        break;
+                case 5:
+                        System.out.println("Friday");
+                        break;
+                case 6:
+                        System.out.println("Saturday");
+                        break;
+                case 7:
+                        System.out.println("Sunday");
+                        break;
+                default:
+                        System.out.println("Invalid day");  
+                }
+        }
+    }
+
+============================================================================================
+
+
+/*
+
+12. Simple calculator using switch
+Logic: Take two numbers and an operator.
+*/
+
+import java.util.*;
+public class Prctice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            System.out.println("Enter first num");
+            int a=sc.nextInt();
+            System.out.println("Enter second num");
+            int b=sc.nextInt();
+
+            System.out.println("Enter operation");
+            char op=sc.next().charAt(0);
+            switch(op)
+                {
+                case '+':
+                        System.out.println(a+b);
+                        break;
+                case '-':
+                        System.out.println(a-b);
+                        break;
+                case '*':
+                        System.out.println(a*b);
+                        break;
+                case '/':
+                        if(b!=0)
+                        {
+                            System.out.println(a/b);
+                        }
+                        else
+                        {
+                            System.out.println("not divisible by b");
+                        }
+                        break;
+               
+                default:
+                        System.out.println("Invalid operator");  
+                }
+        }
+    }
+
+============================================================================================
+
+/*
+
+14. Create a basic ATM menu
+Logic: Select an option for checking balance, depositing, or withdrawing money.
+*/
+
+import java.util.*;
+public class Prctice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner (System.in);
+            int balance=5000;
+            System.out.println("Enter choice");
+            int ch=sc.nextInt();
+            int amt;
+           
+                
+            switch(ch)
+                {
+                case 1:
+                        System.out.println("your balance is " +balance);
+                        break;
+                case 2:
+                        System.out.println("Enter amount to deposit");
+                        amt=sc.nextInt();
+                        balance=amt+balance;
+                        System.out.println("your balance is " +balance);
+                        break;
+                case 3:
+                        System.out.println("Enter withdraw money");
+                        amt=sc.nextInt();
+                        if(amt>balance)
+                        {
+                            System.out.println("Enter valid amount");
+                        }
+                        else
+                        {
+                            balance=balance-amt;
+                            System.out.println("balance is "+balance);
+                        }
+                        
+                        break;
+                
+                default:
+                        System.out.println("Invalid ");  
+                }
+            
+        }
+    }
+============================================================================================
+
+
+while loop
+
+
+1.Sum of numbers from 1 to N
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            System.out.println("Enter n ");
+            int n=sc.nextInt();
+
+            int i=1;
+            int sum=0;
+            while(i<=n)
+                {
+                    sum=sum+i;
+                    i++;
+                }
+             System.out.println("Sum of 1 to " +n+"=> "+sum);
+        }
+    }
+
+============================================================================================
+2.Sum of even numbers from 1 to 100
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            int i=0;
+            int sum=0;
+            while(i<=100)
+                {
+                    if(i%2==0)
+                    {
+                        sum=sum+i;
+                    }
+                    i++;
+                }
+            System.out.println("sum of even 1 to 100=> "+sum);
+        }
+    }
+
+============================================================================================
+3.Sum of odd numbers from 1 to 100
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            int i=0;
+            int sum=0;
+            while(i<=100)
+                {
+                    if(i%2!=0)
+                    {
+                        sum=sum+i;
+                    }
+                    i++;
+                }
+            System.out.println("sum of odd 1 to 100=> "+sum);
+        }
+    }
+
+============================================================================================
+4. square of  1 to 10
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            int i=1;
+            int square=0;
+            while(i<=10)
+                {
+                   square=i*i;
+                    System.out.println("square of" +i+ " is => "+square);
+                    i++;
+                }
+                    
+            
+        }
+    }
+============================================================================================
+
+
+5. cube of 1 to 10
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            int i=1;
+            int square=0;
+            while(i<=10)
+                {
+                   square=i*i*i;
+                    System.out.println("cube of" +i+ " is => "+square);
+                    i++;
+                }
+                    
+            
+        }
+    }
+
+============================================================================================
+6. count of digit
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            System.out.println("Enter Number");
+            int n=sc.nextInt();
+
+            int count=0;
+            while(n!=0)
+                {
+                   n=n/10;
+                    count++;
+                }
+            System.out.println("count of digit is "+count);
+                    
+            
+        }
+    }
+
+============================================================================================
+
+7. Sum of digit num
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            System.out.println("Enter Number");
+            int n=sc.nextInt();               //23
+
+            int sum=0;                 
+            while(n!=0)                     //true
+                {
+                    int digit=n%10;        //23%10=3
+                    sum=sum+digit;          //0+3=3
+                    n=n/10;               //23/10=2
+                }
+            System.out.println("sum of digit is "+sum);
+                    
+            
+        }
+    }
+
+============================================================================================
+
+8.reverse num
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            System.out.println("Enter Number");
+            int n=sc.nextInt();               //23
+
+            int rev=0;                 
+            while(n!=0)                     //true
+                {
+                    int digit=n%10;        //23%10=3
+                    rev=rev*10+digit;          //0+3=3
+                    n=n/10;               //23/10=2
+                }
+            System.out.println("rev of num is "+rev);
+                    
+            
+        }
+    }
+
+============================================================================================
+9. palindrome num
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            System.out.println("Enter Number");
+            int n=sc.nextInt();               //23
+
+            int original=n;
+            int rev=0;                 
+            while(n!=0)                     //true
+                {
+                    int digit=n%10;        //23%10=3
+                    rev=rev*10+digit;          //0+3=3
+                    n=n/10;               //23/10=2
+                }
+            System.out.println("rev of num is "+rev);
+            if(original==rev)
+            {
+                System.out.println("number is palindrome");
+                
+            }
+            else
+            {
+                System.out.println("number is not palindrome");
+            }
+             
+        }
+    }
+
+============================================================================================
+
+
+10.  factorial of number
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            System.out.println("Enter Number");
+            int n=sc.nextInt();               
+
+            int fact=1;
+            int i=1;
+            while(i<=n)
+                {
+                    fact=fact*i;
+                    i++;
+                }
+            System.out.println("factorial of "+n+ "is  "+fact);
+            
+        }
+    }
+
+============================================================================================
+11. prime number
+
+import java.util.*;
+public class Practice
+    {
+        public static void main(String [] x)
+        {
+            Scanner sc=new Scanner(System.in);
+            System.out.println("Enter Number");
+            int n=sc.nextInt();               
+
+            boolean prime=true;
+            if(n<=1)
+            {
+                prime=false;
+            }
+
+            int i=2;
+           while (i <= n / 2 && prime) 
+           {
+                if (n % i == 0) {
+                prime = false;
+                }
+            i++;
+           }
+            if( prime)
+            {
+                System.out.println("num is prime");
+            }
+            else
+            {
+                System.out.println("num is not prime");
+            }
+        }
+    }
+
+===========================================================================================
+
+12. prime number from 1  to 100
+
+import java.util.*;
+
+public class Practice {
+    public static void main(String[] x) {
+
+        int n = 2;
+
+        while (n <= 100) {
+
+            boolean prime = true;
+            int i = 2;
+
+            while (i <= n / 2 && prime) {
+
+                if (n % i == 0) {
+                    prime = false;
+                }
+
+                i++;
+            }
+
+            if (prime) {
+                System.out.println(n);
+            }
+
+            n++;
+        }
+    }
+}
+============================================================================================
+
+13. biggest digit in number
+
+
+import java.util.*;
+
+public class Practice {
+    public static void main(String[] x) {
+
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter num");
+        int n=sc.nextInt();
+
+        int max=0;
+        while(n!=0)
+            {
+                int digit=n%10;
+                if(digit>max)
+                {
+                    max=digit;
+                }
+                n=n/10;
+                
+            }
+        System.out.println("max digit is "+max);
+    }
+}
+============================================================================================
+14.smallest number in digit
+
+import java.util.*;
+
+public class Practice {
+    public static void main(String[] x) {
+
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter num");
+        int n=sc.nextInt();
+
+        int min=9;
+        while(n!=0)
+            {
+                int digit=n%10;
+                if(digit<min)
+                {
+                    min=digit;
+                }
+                n=n/10;
+                
+            }
+        System.out.println("min digit is "+min);
+    }
+}
+============================================================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
